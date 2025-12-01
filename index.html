@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Converter</title>
+    <link rel="stylesheet" href="/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script src="/script.js" defer></script>
+</head>
+<body>
+    <button id="theme_switch" class="theme-switch">
+        <img id="icon" src="./images/sun-dark.svg" alt="icon">
+    </button>
+    <h1 class="header">Simple converter</h1>
+    <button id="toggle-btn" class="toggle-btn">Show converter</button>
+    <div id="box" class="fade hidden">
+        <article class="top-part">
+            <h2 class="header-text">Metric/Imperial Unit Conversion</h2>
+            <input type="text" class="inp" id="input" placeholder="0">
+            <div class="buttons_container">
+                <button class="convet-btn" id="inpt-btn">Convert</button>
+                <button class="reset" id="res-btn">Reset</button>
+            </div>
+        </article>
+        <div class="bottom-part">
+            <div id="length" class="res-w">
+                <p class="b-text">Length (Meter/Feet)</p>
+            </div>
+            <div id="volume" class="res-w">
+                <p class="b-text">Volume (Liters/Gallons)</p>
+            </div>
+            <div id="mass" class="res-w">
+                <p class="b-text">Mass (Kilograms/Pounds)</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
